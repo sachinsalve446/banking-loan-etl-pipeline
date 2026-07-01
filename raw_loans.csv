@@ -1,0 +1,539 @@
+loan_id,applicant_name,age,gender,city,monthly_income,loan_amount,term_months,interest_rate,credit_score,loan_purpose,application_date,status,defaulted
+1167,Neha Verma,32,m,Ahmedabad,81168,3612394,48,10.81,593,Education,30-07-2023,Rejected,1
+1471,Pooja Rao,48,m,Chennai,173129,674824,12,12.1,542, Home,01/22/2024,Approved,0
+1250,Tara Pillai,33,M,Mumbai,72251,766522,60,18.25,762,HOME,14-03-2024,Rejected,0
+1082,Karan Patel,65,Male,Chennai,134230,1915189,48,16.91,570,PERSONAL,23-10-2023,Approved,0
+1072,Nikhil Iyer,65,Male,Mumbai,30056,1410525,12,10.73,711,Education,09/08/2022,Rejected,1
+1452,Priya Reddy,25,m,Kolkata,134885,128705,180,9.14,520, Home,2022-09-30,Pending,0
+1325,Sanjay Sharma,67,f,Kolkata,40478,958458,180,14.17,761,Education,13-08-2022,rejected,0
+1053,Divya Iyer,40,M,Bangalore,89909,240906,12,13.59,584,Education,2024-06-12,rejected,0
+1170,Pooja Singh,46,F,Pune,92202,1646611,180,13.37,703,personal,01/04/2023,Rejected,0
+1464,Tara Joshi,55,m,Chennai,139691,3281003,48,10.54,619,home,03-12-2023,Rejected,0
+1036,Sneha Kulkarni,35,F,Ahmedabad,"Rs.31,164",2387929,48,17.59,582,Education,31-03-2024,Pending,1
+1444,Divya Patel,62,Male,Delhi,31768,752967,180,11.89,674,Edu,02/10/2024,approved,0
+1133,Arjun Patel,22,M,Mumbai,186153,3283902,60,14.66,812,Edu,2023-10-17,Rejected,1
+1187,Amit Verma,42,m,Hyderabad,104387,1896428,84,12.24,589,personal,09/10/2023,approved,0
+1009,  Tara Shah  ,54,Male,Mumbai,196332,3072926,24,15.0,794,PERSONAL,2022-12-15,APPROVED,0
+1125,  Tara Gupta  ,64,Female,Pune,115521,1912016,24,13.81,791,personal,11/18/2022,APPROVED,0
+1395,Vikram Menon,65,f,Bangalore,130738,3862631,36,14.72,809,AUTO,03/11/2022,rejected,0
+1493,Anjali Pillai,65,f,Chennai,25456,550609,60,12.92,554,BUSINESS,19-08-2023,rejected,0
+1303,Pooja Iyer,54,M,Bangalore,127033,2327843,240,11.94,698,auto,11-11-2023,APPROVED,0
+1343,Priya Pillai,44,m,Pune,147064,3816993,60,12.9,781,personal,08/16/2022,approved,0
+1376,Divya Shah,65,f,Hyderabad,45289,749648,36,13.55,778,PERSONAL,06/11/2022,rejected,0
+1503,Manish Sharma,54,F,Chennai,91887,770470,240,7.55,570,Car,01/11/2023,rejected,0
+1294,Sneha Verma,63,m,Pune,150149,3746819,120,12.11,647,personal,18-12-2022,Rejected,0
+1220,Tara Patel,40,f,Bangalore,49311,103120,36,15.22,603,education,06/20/2023,pending,0
+1107,Vikram Reddy,40,m,Hyderabad,186687,3370470,84,16.45,789, Home,05-06-2023,Approved,0
+1156,Anjali Verma,64,m,Kolkata,198955,542477,60,11.54,633,auto,2023-05-05,Rejected,1
+1201,Isha Mehta,62,Female,Hyderabad,197489,2112447,120,15.31,747,Education,03/26/2022,Approved,0
+1301,Anjali Iyer,68,m,Delhi,116880,220432,120,10.57,655,auto,22-08-2023,Approved,0
+1505,Kavya Joshi,66,Male,Mumbai,39560,1426215,180,8.77,665,Edu,24-01-2024,Pending,0
+1234,Rahul Rao,28,M,Ahmedabad,31274,754597,120,16.54,722,Education,01/27/2023,Rejected,0
+1503,Manish Sharma,54,F,Chennai,91887,770470,240,7.55,570,Car,01/11/2023,rejected,0
+1451,Tara Verma,32,f,Ahmedabad,46424,653445,240,15.96,631,Business,03/29/2023,APPROVED,0
+1273,Kavya Verma,21,M,Chennai,209537,1614900,12,17.31,791,Auto,2023-11-24,Pending,0
+1099,Neha Nair,46,M,Pune,63055,3410988,180,16.65,705, Home,2024-05-14,approved,0
+1419,Rahul Shah,53,M,Ahmedabad,149086,696249,48,11.24,767,BUSINESS,05-03-2024,approved,0
+1007,Arjun Singh,62,Female,Hyderabad,186519,1974564,36,10.41,646,BUSINESS,02/04/2024,Rejected,1
+1117,Meera Iyer,63,f,Delhi,155228,1562481,24,17.99,798,Business,04-02-2023,Approved,0
+1143,Neha Sharma,59,Female,Kolkata,189859,3333737,48,15.44,818,Education,06/21/2023,Pending,1
+1070,Kavya Bose,42,m,Hyderabad,188350,386866,84,16.88,793,education,10/04/2023,pending,0
+1447,Arjun Kapoor,21,f,Mumbai,35813,,120,8.57,573,education,08/13/2022,APPROVED,0
+1037,Isha Rao,49,m,Hyderabad,161621,1920297,36,15.68,763,education,2024-02-09,pending,0
+1414,Raj Kapoor,41,M,Delhi,197787,1447889,84,11.86,811,Business,2024-05-02,approved,0
+1400,Nikhil Das,48,Female,Mumbai,177365,3134205,120,15.42,721,Business,2023-06-18,Rejected,0
+1016,Meera Shah,67,M,Delhi,33889,1738716,84,16.31,575,auto,07/14/2022,Rejected,0
+1374,Isha Kulkarni,44,f,Mumbai,179725,1164911,240,7.95,556,Personal,08/10/2022,Approved,0
+1499,Vikram Shah,59,m,Pune,63143,3027514,60,7.82,580,auto,05/27/2024,approved,0
+1518,Anjali Menon,44,Female,Chennai,148272,2715246,24,16.74,794,AUTO,2022-09-29,APPROVED,1
+1267,Vikram Sharma,62,Female,Kolkata,86007,3853862,120,11.95,538,business,12/18/2022,Pending,0
+1032,Tara Rao,63,M,Kolkata,150939,1347233,120,11.09,671,business,16-07-2022,Pending,0
+1517,Manish Sharma,41,Female,Hyderabad,102520,2451401,24,16.39,571,AUTO,05/24/2023,pending,0
+1045,Manish Sharma,40,m,Hyderabad,121980,3998813,48,8.34,644,HOME,05/20/2024,rejected,0
+1181,Raj Joshi,24,M,Hyderabad,78855,3567656,24,11.25,723,,12-10-2023,pending,0
+1090,Vikram Pillai,25,M,Delhi,42439,1861421,24,15.69,710,Auto,08/24/2023,rejected,0
+1230,Nikhil Rao,47,M,Pune,219939,920889,180,10.89,655,Home,06/11/2022,APPROVED,1
+1435,Vikram Menon,63,F,Bangalore,21041,350924,12,9.08,769,Education,2022-03-28,Pending,0
+1339,Sanjay Pillai,36,Male,Ahmedabad,196675,1982401,12,12.8,652, Home,2023-10-11,Pending,0
+1108,Neha Iyer,34,Male,Ahmedabad,68333,1000190,36,9.2,671,Home,09-11-2023,pending,1
+1323,Divya Nair,63,F,Hyderabad,104566,3070971,24,12.8,765,Education,2023-08-28,Pending,0
+1010,Anjali Shah,21,f,Kolkata,149225,3245901,36,13.08,574,PERSONAL,06/04/2023,approved,0
+1260,Raj Iyer,25,Male,Hyderabad,"Rs.53,559",3323723,240,17.17,534,auto,2024-06-15,pending,0
+1050,Isha Das,65,Female,Ahmedabad,135486,3375801,12,8.52,633,Edu,07-09-2022,Pending,1
+1147,Rohan Pillai,41,Female,Pune,164928,3966223,60,10.67,813, business ,09-02-2023,pending,0
+1274,Pooja Joshi,40,F,Delhi,,2161146,60,9.34,543,personal,04/12/2023,rejected,1
+1071,Isha Patel,60,M,Chennai,183455,2920579,60,18.47,566,Education,02/18/2024,Pending,0
+1486,Manish Shah,42,f,Delhi,209795,2058992,12,9.03,802,HOME,26-01-2022,rejected,0
+1208,Divya Reddy,55,Female,Chennai,130628,3509661,48,12.94,685,personal,07/15/2023,approved,1
+1520,Neha Mehta,40,Female,Pune,70448,1787759,120,10.26,783,Edu,02/21/2024,approved,0
+1159,Kavya Reddy,53,Female,Mumbai,136864,603414,240,12.07,808, Home,20-11-2023,Pending,0
+1370,Karan Kapoor,44,Female,Mumbai,185254,2172140,120,15.57,529,BUSINESS,03/05/2024,approved,0
+1512,Nikhil Shah,23,,Bangalore,163926,2815770,60,17.23,604,education,18-05-2022,Pending,0
+1074,Karan Sharma,50,Male,Bangalore,37362,1902748,84,18.36,673,Edu,14-09-2022,pending,0
+1228,Nikhil Reddy,58,M,Bangalore,185042,3489173,120,8.32,810, Home,2023-11-10,approved,0
+1297,Isha Menon,48,M,Delhi,24624,1647485,36,8.08,548,AUTO,2024-02-08,APPROVED,0
+1282,Sneha Patel,21,F,Bangalore,104156,1549578,180,18.01,657,HOME,14-04-2024,approved,0
+1411,Sneha Mehta,26,Female,Kolkata,129949,2603679,84,10.36,814,BUSINESS,05/13/2022,rejected,0
+1018,Kavya Pillai,34,Female,Mumbai,61158,1639528,12,18.34,655,education,03/10/2023,Pending,1
+1017,Meera Iyer,38,Female,Chennai,37761,1908625,240,8.58,796,Home,2024-02-11,approved,0
+1150,Sneha Gupta,21,m,Bangalore,124668,2788430,180,12.75,622,personal,10/20/2022,Approved,0
+1199,Pooja Menon,28,F,Pune,199780,642900,240,11.77,590, business ,2023-03-10,Rejected,1
+1392,Pooja Mehta,40,Male,Ahmedabad,121127,3172200,36,7.7,700,PERSONAL,2022-11-06,rejected,0
+1153,Rohan Nair,42,F,Ahmedabad,187944,1129047,36,7.65,692,PERSONAL,2023-11-22,approved,1
+1264,Amit Pillai,29,f,Bangalore,175585,3409070,12,9.96,676,personal,21-01-2023,Rejected,0
+1114,Vikram Gupta,23,Male,Ahmedabad,200471,3535930,36,15.85,760,Edu,2022-01-06,Approved,0
+1353,Vikram Das,63,Male,Delhi,73200,750073,120,8.63,552,Edu,2022-02-25,pending,0
+1269,Anjali Rao,62,M,Chennai,111135,986705,60,12.13,689,personal,23-08-2023,Rejected,0
+1152,Priya Sharma,40,m,Delhi,105829,1243538,180,18.38,798, business ,05/18/2022,Rejected,0
+1319,Anjali Mehta,29,Female,Bangalore,64961,2425474,36,15.6,767,Personal,13-08-2022,approved,0
+1466,Anjali Sharma,52,m,Delhi,36575,3804234,48,15.44,816,personal,07/23/2022,Pending,0
+1480,Raj Sharma,39,Female,Bangalore,142231,1504166,120,12.38,530,Personal,2022-03-06,pending,0
+1309,  Amit Verma  ,64,M,Mumbai,186145,3071097,24,15.82,819,Home,01/02/2023,Approved,0
+1432,Arjun Menon,57,f,Kolkata,131961,3060634,84,18.39,818, Home,2024-05-17,pending,0
+1255,Karan Rao,67,M,Delhi,119737,2383560,120,13.57,661, business ,2024-06-13,pending,1
+1487,Nikhil Joshi,26,Male,Mumbai,177423,-2739860,48,13.92,633,Personal,2022-01-24,rejected,0
+1002,Pooja Mehta,59,M,Chennai,205700,2775812,240,12.11,749,BUSINESS,2024-04-08,pending,0
+1485,Vikram Shah,41,F,Mumbai,211592,2340700,240,11.14,671,education,02/12/2024,Pending,0
+1051,Divya Pillai,56,m,Pune,129543,3178679,240,11.14,752,personal,2022-09-15,Approved,0
+1001,Sneha Sharma,68,Male,Chennai,76513,635264,24,14.94,799, Home,2022-02-02,Approved,0
+1257,Karan Verma,62,Female,Ahmedabad,27821,772258,60,11.93,725, Home,19-06-2024,Pending,0
+1421,Raj Menon,22,m,Kolkata,,3791887,48,11.03,618,personal,30-06-2023,pending,0
+1056,Meera Menon,57,m,Mumbai,"Rs.177,811",3154159,24,17.92,626,AUTO,2023-11-08,approved,0
+1271,Vikram Singh,42,Female,Ahmedabad,55545,1377008,36,16.07,769,PERSONAL,01-07-2022,Pending,0
+1284,Sneha Kulkarni,58,Female,Ahmedabad,65516,2614075,120,16.07,534,Car,2023-05-15,Rejected,0
+1456,Vikram Patel,33,M,Chennai,146249,1680609,24,16.22,677,Edu,04-05-2024,Approved,0
+1316,Divya Menon,52,m,Delhi,"Rs.64,077",2757639,24,16.76,591,business,09/27/2022,Pending,0
+1096,Manish Pillai,54,f,Kolkata,29905,974921,120,18.33,548,home,2022-11-05,pending,0
+1490,Meera Gupta,58,m,Delhi,55654,921508,60,12.72,788,Personal,28-08-2023,Approved,0
+1418,Karan Kulkarni,26,Female,Chennai,115408,1945432,60,9.88,674,Auto,2023-01-19,pending,0
+1329,Divya Nair,48,F,Kolkata,143079,3262245,48,17.51,562,PERSONAL,06/16/2024,Rejected,0
+1177,Manish Das,65,F,Kolkata,197317,3523144,24,14.69,536, Home,24-01-2023,rejected,0
+1124,Rahul Verma,44,m,Bangalore,26163,648860,180,7.88,554,AUTO,06-01-2023,rejected,0
+1389,Rohan Kapoor,54,Male,Ahmedabad,181326,3111521,36,15.15,529,Edu,11/11/2023,Approved,0
+1405,Anjali Rao,57,f,Bangalore,60499,3694089,36,9.47,546,education,11/13/2022,pending,0
+1277,Amit Patel,65,M,Hyderabad,134474,1644899,24,13.52,762,auto,12/13/2023,Pending,0
+1384,Vikram Gupta,42,M,Ahmedabad,167799,3176077,12,13.53,654, Home,29-05-2023,pending,0
+1172,Meera Menon,30,F,Pune,78298,1643163,48,12.99,692,personal,01/11/2024,Pending,0
+1086,Rahul Pillai,49,Male,Delhi,136490,2163252,48,17.9,542,BUSINESS,04/15/2023,Approved,0
+1312,Rohan Joshi,34,Female,Bangalore,60193,821721,48,14.29,649,Auto,07/05/2022,pending,1
+1059,Tara Menon,49,M,Ahmedabad,198532,1325450,120,17.87,776, business ,2023-03-25,rejected,0
+1278,Neha Kulkarni,63,M,Kolkata,181262,2590214,36,12.11,573,Business,2022-10-17,pending,0
+1151,Manish Das,55,f,Mumbai,63892,1802736,36,17.77,538,education,07/10/2022,pending,0
+1041,Kavya Sharma,45,Male,Hyderabad,207839,742247,180,17.61,793, Home,08/30/2023,Pending,0
+1508,Tara Verma,28,F,Hyderabad,208106,2143419,60,15.91,817,BUSINESS,02/14/2024,Rejected,0
+1419,Rahul Shah,53,M,Ahmedabad,149086,696249,48,11.24,767,BUSINESS,05-03-2024,approved,0
+1113,Divya Sharma,47,M,Hyderabad,149598,1618508,48,11.75,561,Personal,29-01-2022,Approved,0
+1218,Meera Kulkarni,65,Female,Delhi,185913,2300515,240,14.28,662,HOME,03/22/2022,approved,0
+1224,Arjun Bose,25,m,Pune,49300,2155712,12,9.47,784, Home,12-03-2022,pending,0
+1219,Isha Rao,46,m,Delhi,99309,2980459,120,15.53,642,home,30-03-2022,Approved,0
+1101,Divya Gupta,36,M,Bangalore,85100,877417,36,14.13,558,Car,04/21/2023,pending,1
+1047,Divya Shah,66,F,Hyderabad,64173,3127760,240,18.12,658, business ,22-04-2023,pending,1
+1302,Nikhil Gupta,23,F,Pune,174468,263303,60,12.9,813,BUSINESS,03/16/2022,APPROVED,1
+1139,Sanjay Joshi,23,Female,Mumbai,167495,2406430,48,11.49,667, Home,01-06-2023,pending,1
+1030,Arjun Sharma,28,Male,Bangalore,170198,1163446,12,8.69,742,PERSONAL,16-03-2024,Rejected,1
+1005,Sneha Verma,38,Female,Pune,60638,1602651,84,9.8,656,home,07/01/2023,approved,0
+1129,Isha Joshi,50,m,Bangalore,178418,3758798,24,8.22,723,Edu,25-02-2023,pending,1
+1397,Vikram Singh,27,F,Bangalore,24867,3247936,60,14.16,638,business,08/25/2022,Approved,0
+1225,Neha Rao,26,m,Ahmedabad,20089,1597359,48,10.71,675,business,21-04-2023,rejected,0
+1091,Sneha Kulkarni,43,f,Hyderabad,207021,265780,60,14.1,700,home,06/08/2022,Rejected,0
+1065,Sneha Shah,28,f,Bangalore,148646,3961830,60,13.1,659,education,2023-04-29,Rejected,1
+1173,Nikhil Iyer,67,Male,Bangalore,54689,3071213,240,12.87,797,Home,2024-05-09,pending,0
+1379,Rohan Rao,22,f,Kolkata,163139,2194428,240,13.78,812,Auto,08-02-2022,APPROVED,0
+1412,Raj Pillai,52,F,Chennai,203751,1268395,48,7.52,532,Edu,2024-03-26,Pending,0
+1184,Isha Kapoor,53,Female,Delhi,24884,425888,84,13.6,686,Education,26-10-2022,Rejected,0
+1131,Priya Nair,54,F,Kolkata,61163,729338,84,17.78,635,PERSONAL,2022-10-18,APPROVED,0
+1310,Neha Reddy,39,Female,Hyderabad,121576,3498231,12,12.71,793,auto,04-02-2024,pending,1
+1175,Kavya Pillai,22,M,Hyderabad,21106,120154,240,15.44,794,Personal,05/30/2023,Pending,0
+1300,Tara Shah,35,f,Pune,215946,2517866,240,15.62,620,AUTO,2023-04-05,Pending,0
+1020,Anjali Patel,53,M,Bangalore,35962,2545758,24,14.93,640,Education,2023-08-07,rejected,1
+1142,Tara Menon,58,Male,Ahmedabad,203791,2411075,60,12.72,528,personal,2023-11-21,Rejected,1
+1239,Manish Rao,68,f,Pune,173074,168306,84,17.92,808,auto,06-05-2024,rejected,0
+1248,Amit Kulkarni,62,F,Hyderabad,59183,274629,24,11.14,617,Edu,07/22/2023,Pending,1
+1467,Pooja Nair,41,F,Delhi,80159,3144338,120,17.07,712,Auto,04/28/2023,Rejected,0
+1178,Priya Sharma,65,F,Delhi,149034,3595570,120,14.59,689,Business,2023-06-25,approved,0
+1492,Manish Menon,52,m,Ahmedabad,76856,162575,12,9.19,673,Education,11/01/2023,APPROVED,0
+1290,Pooja Shah,42,m,Ahmedabad,205867,2806359,84,15.38,578,home,03-01-2022,APPROVED,0
+1380,Vikram Bose,44,m,Chennai,79078,1124764,60,8.51,724,business,2024-01-22,Pending,0
+1033,Anjali Menon,46,m,Mumbai,97658,1253403,48,12.23,816,BUSINESS,22-04-2023,Rejected,0
+1039,Sanjay Gupta,66,F,Delhi,126755,1759595,84,13.47,732,home,02-05-2024,Rejected,1
+1207,Rahul Verma,53,f,Kolkata,200112,3977278,84,12.5,769,PERSONAL,01/03/2022,Approved,0
+1123,Nikhil Kulkarni,31,f,Ahmedabad,110155,1925397,12,15.49,700, business ,10/09/2022,pending,0
+1393,Priya Bose,45,M,Kolkata,77135,686310,84,17.37,590, Home,06/18/2023,rejected,0
+1180,Manish Gupta,66,Female,Delhi,96453,731365,48,13.73,719,BUSINESS,01/29/2023,approved,0
+1120,Priya Rao,40,m,Hyderabad,160352,2035582,60,7.9,617,personal,2024-06-01,pending,0
+1402,Nikhil Iyer,48,Male,Mumbai,198867,2218327,36,12.6,751,Home,07/04/2022,Pending,1
+1350,Divya Singh,57,m,Bangalore,92608,1539435,84,14.91,769,Education,01/26/2023,APPROVED,0
+1403,  Vikram Verma  ,47,Male,Ahmedabad,24530,800271,180,13.99,623,Education,14-09-2022,Pending,0
+1337,Isha Menon,67,m,Pune,109088,3470517,60,9.99,619,education,2023-08-12,APPROVED,0
+1289,Meera Patel,56,m,Mumbai,41827,3370979,60,17.29,807,Car,16-12-2022,pending,0
+1116,Nikhil Reddy,28,Female,Mumbai,183663,2211642,48,15.4,669,Education,22-09-2023,approved,1
+1275,Raj Rao,48,f,Bangalore,107845,3830677,180,11.45,616,Car,2022-01-20,approved,0
+1209,Kavya Rao,64,M,Mumbai,44102,,180,7.68,600,education,01-01-2022,approved,0
+1212,Sneha Kulkarni,65,F,Ahmedabad,36567,1010272,120,8.48,572,HOME,12-01-2023,approved,0
+1292,Sanjay Singh,50,F,Pune,46250,3225714,120,8.01,583,education,11/06/2023,rejected,0
+1119,Arjun Iyer,64,Female,Ahmedabad,183605,814529,36,8.19,754,HOME,2022-07-26,pending,0
+1438,Kavya Reddy,30,f,Kolkata,139880,2218243,24,13.26,565,Car,10/08/2023,Pending,0
+1195,Neha Patel,66,M,Mumbai,107935,2767782,24,14.95,604,auto,2023-07-20,APPROVED,1
+1461,Anjali Joshi,56,F,Ahmedabad,81869,3932564,12,8.97,712,Auto,19-06-2024,Approved,0
+1328,Tara Kapoor,21,f,Hyderabad,154850,1814476,84,17.12,791,Education,01-04-2024,pending,0
+1110,Tara Menon,68,Female,Chennai,157987,1053145,60,18.12,760,AUTO,11/26/2023,Rejected,0
+1358,Kavya Menon,21,Female,Kolkata,174500,1019787,12,13.53,616,Edu,24-03-2023,approved,0
+1112,Isha Nair,66,m,Delhi,92727,401797,36,10.5,782,Car,2022-04-04,pending,0
+1296,Divya Gupta,66,f,Bangalore,150092,2325374,84,15.31,700, business ,08/20/2023,Pending,0
+1158,Manish Nair,24,m,Chennai,168130,2300915,36,9.31,786,Education,2023-11-28,Pending,1
+1357,Divya Kulkarni,37,F,Kolkata,20767,50387,240,16.47,589,personal,04/26/2023,Approved,0
+1186,Karan Kulkarni,40,Female,Delhi,112666,1105705,48,15.43,773,business,2023-04-14,approved,0
+1349,Karan Pillai,61,M,Ahmedabad,213190,1453651,60,11.47,806,BUSINESS,2022-12-19,Rejected,0
+1058,Rahul Das,37,f,Chennai,129447,531406,240,9.97,596,Personal,2022-03-15,approved,0
+1154,Sanjay Kulkarni,53,,Delhi,123076,2857062,24,9.53,591,education,2022-09-12,APPROVED,0
+1326,Manish Iyer,60,f,Kolkata,61967,3087459,84,17.65,555,Car,2023-01-30,Approved,0
+1386,Arjun Reddy,28,f,Hyderabad,129028,1582043,84,9.6,696,Business,28-02-2024,approved,0
+1122,Karan Reddy,67,Female,Delhi,130881,2576872,36,13.5,684,Home,12/02/2022,APPROVED,0
+1216,  Sneha Das  ,52,f,Delhi,156487,3777580,12,18.36,682,Car,05/31/2024,Rejected,0
+1425,Rahul Shah,57,F,Delhi,201133,2014091,24,12.51,758,Education,2022-08-18,pending,1
+1238,Manish Das,31,M,Chennai,190193,1061468,60,13.37,548,Car,2022-12-30,approved,0
+1052,Arjun Nair,68,m,Bangalore,68211,957582,180,10.54,788,BUSINESS,2022-04-13,APPROVED,0
+1375,Pooja Kapoor,45,F,Chennai,155938,2805139,48,13.77,611, business ,2024-02-04,pending,1
+1095,Priya Reddy,38,Female,Hyderabad,145313,2596261,180,12.06,630,Business,20-12-2022,Approved,0
+1025,Karan Patel,21,Male,Bangalore,185015,1148720,36,15.65,802,Edu,2022-01-10,Approved,0
+1369,Kavya Singh,57,F,Pune,102850,3121918,180,10.53,803,Auto,2023-06-28,Rejected,0
+1348,Raj Kapoor,67,Male,Ahmedabad,96652,1102661,240,16.94,544,Education,2023-12-09,Approved,0
+1367,Arjun Patel,24,Male,Bangalore,201848,2299628,24,8.88,639,PERSONAL,03/18/2024,pending,0
+1229,Karan Rao,46,f,Pune,101376,1949004,60,10.07,623,Auto,2022-06-09,approved,0
+1176,Anjali Nair,27,m,Bangalore,81168,855021,240,10.28,701,personal,22-03-2022,Rejected,0
+1080,Arjun Das,62,M,Ahmedabad,201783,1317477,120,8.78,543,HOME,2023-05-20,Approved,0
+1439,Isha Menon,60,M,Pune,158255,3315379,12,12.66,782,Edu,22-01-2024,Rejected,0
+1475,Tara Kapoor,57,F,Delhi,180648,3744541,84,15.59,548,BUSINESS,2022-02-22,Rejected,0
+1126,Sneha Sharma,68,F,Ahmedabad,,1673142,240,8.8,653,Education,19-09-2023,Pending,0
+1365,Rohan Joshi,24,f,Chennai,47603,1039712,120,11.07,605,PERSONAL,03-05-2022,pending,0
+1371,Rahul Kapoor,45,F,Ahmedabad,218732,2363023,36,14.24,685,Edu,2022-11-26,Approved,1
+1276,Rohan Sharma,58,m,Bangalore,50286,1587595,12,11.63,650,Business,2023-09-01,Pending,0
+1463,Anjali Patel,59,F,Ahmedabad,178445,419187,60,11.33,522,business,2022-07-16,rejected,0
+1193,Manish Das,49,Male,Hyderabad,139389,3289438,240,9.16,532,Education,30-10-2022,Approved,0
+1509,Kavya Verma,52,m,Kolkata,56633,3271223,180,8.69,648,education,08/25/2022,approved,0
+1283,Sanjay Verma,50,Male,Hyderabad,198853,3617975,180,16.3,605,home,12/14/2023,Approved,0
+1104,Nikhil Singh,41,m,Ahmedabad,149430,682757,12,12.46,695,home,2022-02-10,Pending,0
+1200,Anjali Kapoor,31,Female,Kolkata,54777,834748,84,16.76,547,Personal,2023-05-12,approved,0
+1100,Manish Verma,54,M,Hyderabad,99336,3178132,84,9.94,606,Home,06/28/2023,approved,0
+1262,  Pooja Joshi  ,52,m,Ahmedabad,64552,3701060,180,13.96,699,Personal,07-05-2024,Pending,0
+1516,Rahul Menon,28,Male,Bangalore,23167,2308283,84,7.91,736, business ,2022-10-01,Pending,0
+1388,Tara Gupta,39,M,Pune,199874,3423398,24,10.86,761,HOME,08/03/2022,rejected,0
+1495,Divya Iyer,24,Male,Pune,127973,2718613,84,8.04,669,Business,2023-06-11,pending,0
+1324,Amit Das,23,F,Bangalore,53317,2690483,240,7.93,813,Auto,20-06-2022,approved,1
+1198,Tara Verma,60,Female,Delhi,109206,1526331,180,14.29,672,Business,2023-11-20,APPROVED,0
+1062,Anjali Rao,47,f,Ahmedabad,93554,2829076,120,16.45,, Home,01-04-2022,APPROVED,0
+1340,Arjun Kulkarni,43,m,Mumbai,201715,3540403,60,10.23,567,Edu,06-02-2024,Approved,1
+1331,Meera Bose,37,m,Hyderabad,166024,1583622,60,18.41,723,Car,07/20/2023,Rejected,0
+1510,Sneha Patel,25,Female,Mumbai,64948,1654879,84,9.18,569, Home,22-03-2024,approved,0
+1362,Arjun Kulkarni,40,Female,Pune,139552,2973156,12,11.13,594,HOME,05-03-2024,Approved,1
+1422,Sneha Bose,30,F,Kolkata,48005,113991,240,13.15,625,BUSINESS,17-07-2023,APPROVED,0
+1356,Anjali Shah,61,f,Hyderabad,155221,2733459,240,10.91,697,Edu,2022-08-21,Rejected,0
+1141,Priya Patel,23,F,Pune,142189,2228239,180,9.14,783,AUTO,20-09-2023,approved,0
+1378,Isha Bose,44,Female,Ahmedabad,122094,50820,12,18.31,528,business,2022-11-06,APPROVED,0
+1191,Isha Mehta,65,Female,Mumbai,112248,2992867,240,14.03,563,home,11/05/2023,APPROVED,0
+1263,Neha Sharma,45,M,Bangalore,168014,3320844,48,16.93,635,AUTO,30-10-2023,rejected,0
+1251,Karan Reddy,62,m,Hyderabad,66465,1606172,120,11.56,748,HOME,27-03-2023,APPROVED,0
+1261,Pooja Patel,50,M,Pune,202715,885126,60,11.55,757, business ,2023-10-13,Pending,0
+1336,Amit Iyer,26,Male,Hyderabad,110570,2858766,120,11.96,622,Business,01/25/2024,Approved,0
+1148,Neha Patel,39,f,Delhi,108797,3925577,180,14.72,765,auto,04/27/2024,APPROVED,1
+1446,Meera Bose,42,Male,Kolkata,43762,1120990,120,12.57,643,business,17-06-2023,Pending,0
+1013,Isha Singh,66,Male,Hyderabad,194078,2775786,84,12.32,784,Education,2022-09-11,Approved,0
+1327,Rohan Mehta,53,f,Hyderabad,57206,2589697,24,9.45,539,Business,06-04-2022,Pending,0
+1266,Rahul Rao,38,f,Pune,90583,1145329,60,9.57,784,Auto,04/04/2024,Rejected,0
+1034,Raj Pillai,68,F,Delhi,92392,2211962,84,8.53,640,Personal,2024-04-05,approved,0
+1279,Kavya Singh,59,F,Kolkata,155139,895878,84,15.24,671,Auto,16-07-2023,approved,0
+1205,Isha Bose,59,m,Bangalore,102843,3003015,60,10.68,656,Business,19-05-2022,Approved,0
+1359,Sanjay Verma,35,Male,Delhi,128687,2672794,48,13.18,659,PERSONAL,01/31/2024,pending,0
+1247,Neha Sharma,41,,Delhi,37451,1483647,36,17.27,602,Home,12/13/2022,rejected,0
+1188,Arjun Iyer,46,Male,Kolkata,210642,2964864,180,18.15,644,personal,15-10-2022,APPROVED,0
+1243,  Divya Das  ,63,m,Bangalore,117191,1336909,60,8.9,520, business ,05/21/2024,Approved,0
+1478,Kavya Mehta,54,M,Ahmedabad,204076,2280969,240,17.39,751,BUSINESS,03/30/2024,Pending,0
+1116,Nikhil Reddy,28,Female,Mumbai,183663,2211642,48,15.4,669,Education,22-09-2023,approved,1
+1244,Tara Rao,60,F,Delhi,148071,639901,84,15.7,641,personal,06/21/2022,Approved,0
+1160,Sanjay Bose,21,f,Chennai,169600,356308,12,12.16,552,Business,12-03-2022,Approved,0
+1476,Nikhil Patel,44,Male,Bangalore,187914,2393737,24,13.67,624,AUTO,09/02/2022,Approved,0
+1460,Arjun Nair,64,m,Bangalore,102302,3558229,48,15.91,608,Personal,04-05-2022,approved,0
+1506,Pooja Kapoor,47,Male,Hyderabad,67488,3643569,24,17.34,763,Personal,01/14/2022,Rejected,0
+1338,Meera Mehta,27,m,Delhi,149902,1284181,84,17.92,,PERSONAL,04/12/2024,APPROVED,0
+1280,Arjun Das,21,M,Delhi,46948,3553217,180,9.14,566,Business,01/11/2024,Approved,0
+1138,Rohan Joshi,24,M,Kolkata,147733,2556175,180,10.64,524, Home,18-05-2022,Pending,0
+1430,Isha Nair,49,F,Kolkata,124376,341955,24,15.04,714,personal,10/23/2023,Approved,0
+1246,Anjali Kulkarni,52,Female,Pune,"Rs.161,136",1624321,24,16.62,815,auto,2023-04-08,pending,0
+1236,Rahul Bose,45,F,Hyderabad,70286,2745480,240,10.24,798, Home,03/11/2024,APPROVED,0
+1042,Rahul Kulkarni,29,Female,Bangalore,31181,1141174,120,11.1,752,personal,19-02-2024,APPROVED,0
+1420,Raj Gupta,34,f,Mumbai,138420,1675662,240,8.77,679,Home,08-12-2022,Approved,0
+1079,Amit Bose,55,M,Ahmedabad,114622,2872046,60,13.93,710,home,2023-04-28,rejected,1
+1385,Vikram Pillai,56,F,Ahmedabad,121630,2785728,48,13.67,788,auto,15-03-2022,pending,0
+1055,Vikram Gupta,57,Male,Delhi,83061,546821,240,15.91,635, business ,07-04-2023,APPROVED,1
+1192,Tara Patel,57,f,Hyderabad,215311,1440817,120,8.67,,Personal,06/07/2023,rejected,1
+1468,Meera Gupta,34,m,Ahmedabad,64677,1674581,84,9.0,619,personal,27-07-2022,approved,0
+1063,Sneha Verma,53,M,Ahmedabad,126330,277348,48,13.2,775,Education,28-07-2022,rejected,0
+1372,Rahul Patel,29,F,Mumbai,"Rs.70,973",-499021,180,9.61,536, business ,05-11-2023,rejected,1
+1014,Amit Kapoor,35,m,Chennai,19885,347766,12,10.02,536,Personal,2023-06-11,APPROVED,0
+1169,Tara Patel,25,F,Chennai,143670,926144,84,10.84,527,auto,2024-01-30,Pending,0
+1408,Priya Iyer,30,M,Pune,27626,659744,12,14.84,672,Personal,2022-02-20,Rejected,0
+1330,Rohan Sharma,66,f,Mumbai,169515,2241694,24,13.22,712,AUTO,23-02-2023,Approved,0
+1127,Rohan Nair,29,M,Ahmedabad,63260,3819333,180,18.47,683,PERSONAL,03/08/2022,rejected,0
+1040,Amit Verma,51,M,Pune,96279,3210303,120,16.89,734,business,2023-05-15,APPROVED,0
+1214,Rahul Nair,29,M,Hyderabad,110152,1850986,84,16.2,646,PERSONAL,2022-03-28,rejected,1
+1315,Meera Iyer,21,Male,Chennai,76071,3037179,120,10.54,704,AUTO,17-06-2024,Rejected,0
+1180,Manish Gupta,66,Female,Delhi,96453,731365,48,13.73,719,BUSINESS,01/29/2023,approved,0
+1400,Nikhil Das,48,Female,Mumbai,177365,3134205,120,15.42,721,Business,2023-06-18,Rejected,0
+1381,Kavya Iyer,52,f,Delhi,174036,2743811,60,7.91,815,Education,2024-03-09,pending,0
+1513,Kavya Nair,,f,Ahmedabad,191035,2372738,240,13.79,763,business,2023-06-03,Rejected,0
+1261,Pooja Patel,50,M,Pune,202715,885126,60,11.55,757, business ,2023-10-13,Pending,0
+1346,Arjun Joshi,32,Female,Hyderabad,73189,1807803,84,11.52,725,personal,07/04/2022,approved,1
+1404,Sneha Reddy,28,f,Ahmedabad,184218,1572294,24,13.26,716,business,01/23/2023,Rejected,0
+1146,Isha Rao,55,Male,Kolkata,177927,2080798,48,18.03,662,BUSINESS,19-08-2022,pending,0
+1282,Sneha Patel,21,F,Bangalore,104156,1549578,180,18.01,657,HOME,14-04-2024,approved,0
+1048,Karan Rao,36,M,Kolkata,136175,1072837,180,13.77,714,Personal,22-05-2023,approved,0
+1179,Manish Pillai,38,M,Delhi,197418,3932184,60,17.39,808,home,20-05-2024,Approved,0
+1064,Neha Shah,65,Female,Delhi,25567,2692504,48,15.31,679,Business,20-07-2023,Approved,0
+1076,Tara Pillai,39,F,Pune,75410,2720168,48,14.33,590,Home,13-11-2022,Approved,1
+1058,Rahul Das,37,f,Chennai,129447,531406,240,9.97,596,Personal,2022-03-15,approved,0
+1354,Raj Reddy,27,Male,Bangalore,40101,2796567,120,10.9,646,personal,2023-10-04,approved,1
+1390,Anjali Patel,39,F,Kolkata,31915,2000187,12,8.23,658,Personal,20-01-2022,pending,0
+1249,Karan Menon,40,F,Delhi,31011,1697951,240,16.74,598,HOME,04-01-2022,Approved,0
+1288,Pooja Reddy,50,Female,Ahmedabad,41073,3642795,180,12.42,580,Edu,2023-11-01,Approved,0
+1183,Vikram Verma,41,Male,Delhi,41991,71790,60,12.39,658,home,2022-03-31,Rejected,0
+1227,Sneha Singh,54,F,Hyderabad,146982,301218,36,15.33,567,home,05/15/2024,Rejected,0
+1021,Priya Reddy,47,f,Pune,86358,906725,84,10.13,722,AUTO,14-04-2023,pending,0
+1416,Raj Menon,57,f,Pune,163536,2297666,12,9.79,689,Personal,02-06-2022,pending,0
+1334,Rahul Bose,35,Male,Delhi,177653,208357,120,17.74,725,BUSINESS,12/30/2023,Approved,0
+1320,Karan Joshi,35,M,Chennai,153760,3857279,84,11.77,752,Home,27-10-2023,Approved,1
+1342,Karan Singh,35,F,Chennai,180161,1543287,36,16.07,581, Home,2023-09-21,pending,1
+1084,Isha Singh,58,F,Chennai,104129,3297937,36,16.18,521,Personal,05/14/2022,APPROVED,0
+1434,Arjun Verma,46,Female,Hyderabad,160899,935904,36,12.72,616, business ,13-05-2024,pending,0
+1387,Tara Shah,60,F,Ahmedabad,29764,3926431,48,9.7,711,Auto,04/26/2022,Approved,0
+1019,Kavya Gupta,33,Male,Chennai,33331,2479258,240,8.17,680,Home,22-08-2023,rejected,1
+1469,Manish Patel,38,F,Delhi,140037,1973419,120,9.38,695,AUTO,2023-09-11,pending,1
+1514,Kavya Verma,60,f,Pune,218925,1243017,84,8.18,543,AUTO,12/24/2022,rejected,0
+1313,Priya Kapoor,50,f,Delhi,94192,2867252,24,10.26,621, business ,05-12-2022,approved,0
+1441,Tara Sharma,39,Female,Delhi,51245,2170623,24,16.87,662,Personal,23-09-2023,APPROVED,0
+1489,Divya Sharma,39,Male,Pune,98762,1918881,240,8.46,747,education,2022-10-23,pending,0
+1028,Pooja Bose,31,f,Delhi,118281,3708132,12,16.94,633,Car,25-12-2022,pending,0
+1226,Rohan Kapoor,36,F,Mumbai,125488,150286,48,13.46,524,Personal,02/17/2024,Rejected,0
+1285,Priya Reddy,37,f,Pune,21240,-3005173,240,15.94,815,business,17-11-2023,rejected,1
+1078,Karan Pillai,39,f,Pune,48191,2014324,24,9.05,635,Edu,2023-01-10,pending,0
+1252,Karan Patel,30,f,Delhi,40467,2852387,84,16.39,731,business,2023-07-21,pending,0
+1162,Vikram Joshi,28,F,Hyderabad,156632,584132,48,16.68,531,personal,11/21/2023,rejected,0
+1085,Sneha Sharma,29,M,Pune,80372,2519828,84,7.67,655,home,30-01-2024,rejected,0
+1224,Arjun Bose,25,m,Pune,49300,2155712,12,9.47,784, Home,12-03-2022,pending,0
+1496,Sneha Iyer,55,Male,Pune,197560,3404928,60,10.49,705,HOME,2024-04-23,Approved,0
+1501,Manish Patel,51,M,Kolkata,29345,327861,60,14.84,569,home,2023-08-25,approved,0
+1136,Nikhil Nair,38,Female,Chennai,54930,456057,12,10.69,716, business ,2022-09-12,pending,0
+1457,Arjun Patel,42,f,Mumbai,124301,545712,48,16.38,787,Edu,06/10/2024,approved,1
+1399,Priya Kulkarni,21,Male,Hyderabad,76341,3163711,48,15.84,553,Car,06/06/2024,Rejected,0
+1409,Anjali Menon,60,f,Bangalore,137364,3192937,84,17.75,567,personal,13-01-2023,pending,0
+1413,Tara Kulkarni,47,M,Pune,109658,2400552,48,7.62,623,personal,2024-03-20,APPROVED,0
+1185,Isha Das,57,m,Bangalore,197651,1646905,36,9.03,674,personal,2022-05-30,approved,0
+1144,Sanjay Gupta,64,,Mumbai,168095,2988197,24,9.6,745,personal,05-06-2022,Pending,0
+1256,Manish Mehta,47,M,Hyderabad,57227,671594,24,17.67,808,HOME,06/07/2024,APPROVED,0
+1066,Vikram Verma,33,m,Bangalore,36300,1208665,120,11.24,779,,10/17/2022,APPROVED,1
+1023,Anjali Shah,55,f,Kolkata,178347,3435222,240,7.59,803,PERSONAL,2022-04-17,APPROVED,0
+1507,Sanjay Shah,54,f,Delhi,49252,651327,120,11.91,572,Auto,2023-01-08,APPROVED,0
+1060,Meera Rao,59,Male,Mumbai,41940,1010178,12,18.5,657,Business,2024-02-21,Rejected,1
+1407,Pooja Singh,58,f,Ahmedabad,136944,1770299,180,8.37,523,AUTO,09/27/2023,rejected,0
+1073,Anjali Iyer,32,M,Hyderabad,180453,2915274,48,12.97,818,auto,04/18/2023,APPROVED,0
+1222,Manish Reddy,52,Female,Pune,32533,2145516,36,11.54,650,Home,08/22/2022,rejected,0
+1272,Amit Shah,38,F,Bangalore,169068,3256477,36,12.89,565,Car,11-10-2023,Rejected,0
+1163,Isha Verma,35,F,Ahmedabad,108743,700626,60,9.57,577, Home,2023-09-22,approved,0
+1440,Neha Menon,31,M,Kolkata,208571,3342619,60,8.18,762,business,2023-08-10,Pending,0
+1382,Divya Kulkarni,47,M,Chennai,213999,2787954,12,14.47,715,HOME,2023-06-21,APPROVED,1
+1240,Anjali Pillai,23,M,Mumbai,78980,2573556,48,7.72,764,HOME,2023-09-21,pending,0
+1174,Amit Kulkarni,29,f,Chennai,35817,3016084,36,7.6,778,education,03/03/2022,Pending,1
+1253,Raj Kulkarni,55,f,Ahmedabad,168133,-3747924,48,12.74,560,Edu,02/05/2022,rejected,1
+1258,Priya Pillai,38,Male,Mumbai,106569,,60,10.92,771,home,18-05-2022,Pending,0
+1484,Rohan Kapoor,66,M,Pune,108137,670523,84,12.43,603,BUSINESS,2022-05-05,Rejected,0
+1442,Amit Nair,59,F,Bangalore,190793,1923399,84,16.39,653,Car,07/05/2022,pending,0
+1092,Sneha Joshi,56,Male,Delhi,217912,1218399,48,16.38,807,Business,09/16/2023,pending,0
+1298,Vikram Patel,65,Male,Chennai,215550,2319840,12,11.45,751,home,01/31/2024,rejected,0
+1022,Amit Shah,60,m,Delhi,"Rs.37,204",2305002,48,13.06,587,Personal,2024-06-19,APPROVED,0
+1287,Kavya Pillai,31,M,Ahmedabad,102052,1060373,84,18.17,545,business,07/18/2023,Rejected,0
+1242,Manish Nair,42,Male,Pune,53769,,120,16.21,769,Personal,12/26/2023,Pending,1
+1498,Tara Mehta,,f,Delhi,127404,1981440,24,8.78,, Home,23-12-2022,Pending,0
+1364,Raj Singh,51,Female,Kolkata,102689,715264,12,15.69,801,Business,17-09-2022,Pending,0
+1203,Divya Kapoor,23,f,Ahmedabad,161223,966631,120,8.63,646,Personal,06-04-2023,APPROVED,0
+1155,Pooja Shah,38,Male,Kolkata,170688,3081989,12,10.38,704,Auto,2023-11-15,Rejected,0
+1415,Arjun Pillai,51,M,Bangalore,144221,701737,180,17.31,794,personal,13-03-2024,Pending,0
+1318,Divya Verma,35,m,Kolkata,53096,,240,13.11,723,PERSONAL,01/11/2022,approved,1
+1259,Arjun Bose,67,Female,Delhi,67266,1902693,48,17.55,728,Edu,07-06-2024,pending,0
+1130,Rahul Gupta,41,f,Delhi,135958,2003846,240,11.29,802,business,2024-02-26,Rejected,1
+1003,Meera Rao,38,F,Chennai,218145,1461779,24,8.52,569,personal,11-09-2023,pending,0
+1024,Sneha Kapoor,30,Male,Kolkata,176552,933444,84,9.74,655, business ,2022-09-15,Approved,0
+1307,Meera Nair,34,m,Hyderabad,187492,3475716,24,15.72,598, Home,05-01-2024,Approved,0
+1344,Raj Kulkarni,51,m,Mumbai,149720,1506635,120,16.96,609,Education,12/17/2023,Rejected,0
+1311,Neha Gupta,40,f,Pune,20922,2371648,240,9.06,541, Home,07/05/2023,Approved,0
+1182,Kavya Das,43,m,Hyderabad,131206,829040,120,8.44,671,Auto,26-03-2022,approved,0
+1242,  Manish Nair  ,42,Male,Pune,53769,,120,16.21,769,Personal,12/26/2023,Pending,1
+1398,  Rahul Pillai  ,29,m,Ahmedabad,204651,2774487,84,9.52,718,education,2022-05-21,approved,0
+1171,Sneha Pillai,41,F,Pune,100030,1786148,12,13.69,633,Auto,09/25/2022,rejected,1
+1027,Divya Kapoor,47,m,Bangalore,80059,3676419,36,18.24,610,Education,07/03/2022,APPROVED,0
+1031,Raj Nair,45,m,Chennai,84773,236170,120,7.52,795,AUTO,2023-03-18,Pending,0
+1459,Neha Nair,50,m,Bangalore,172938,318257,24,8.76,632,home,13-03-2023,pending,0
+1049,Rohan Joshi,37,Male,Kolkata,174278,2990977,60,13.61,784,Auto,09/05/2022,Rejected,0
+1038,Raj Pillai,61,,Kolkata,133309,374988,60,10.08,691,PERSONAL,2022-03-24,approved,0
+1132,Isha Bose,29,f,Kolkata,179068,2287569,24,13.03,606,business,06/25/2022,rejected,1
+1306,Priya Menon,,F,Pune,152714,395381,24,9.34,795,Business,2023-10-04,approved,0
+1217,Isha Iyer,51,M,Mumbai,171973,333252,12,10.38,540, Home,03-06-2023,Pending,1
+1363,Kavya Iyer,33,Male,Hyderabad,21307,561543,48,11.73,746,Auto,23-07-2022,Pending,0
+1197,Rohan Bose,66,M,Delhi,158742,834166,84,11.09,754,HOME,18-11-2023,rejected,0
+1429,Meera Kulkarni,57,Male,Chennai,63373,2829197,24,15.63,813,Education,08/30/2023,Rejected,0
+1109,Vikram Verma,30,F,Bangalore,199625,3284218,36,15.43,542,education,11/24/2023,approved,0
+1479,Rohan Shah,26,M,Hyderabad,,1259522,24,8.7,661,home,2023-05-24,pending,0
+1204,Nikhil Nair,36,F,Pune,204319,2609623,120,9.33,591,auto,2024-04-04,rejected,0
+1355,Anjali Sharma,23,f,Pune,103249,3674890,180,12.64,796,PERSONAL,2023-04-01,Pending,1
+1166,Isha Iyer,61,f,Hyderabad,163712,2128784,12,18.2,715,BUSINESS,15-12-2023,Rejected,0
+1482,Neha Iyer,37,F,Ahmedabad,115491,1258573,12,9.13,665,Education,2023-09-26,Pending,1
+1241,Arjun Iyer,41,M,Mumbai,56721,2510417,36,16.02,789,Personal,01/18/2023,Pending,0
+1006,Nikhil Verma,38,f,Chennai,197467,1410140,12,10.02,536,personal,2022-10-02,approved,1
+1472,Raj Verma,51,f,Delhi,136604,2127376,48,8.41,526,Education,16-05-2022,APPROVED,0
+1235,Divya Singh,32,Male,Kolkata,134919,3755347,36,7.88,645,personal,02/26/2023,Rejected,0
+1458,Pooja Reddy,23,f,Bangalore,146160,2792368,12,12.68,543,auto,2022-01-15,Pending,0
+1351,Vikram Iyer,61,Male,Hyderabad,183484,2618214,120,16.84,556,home,2022-12-18,APPROVED,0
+1299,Pooja Mehta,65,Male,Mumbai,118029,1675522,120,18.02,680,Business,01/14/2022,APPROVED,0
+1190,Meera Pillai,29,f,Kolkata,81444,1109823,36,15.37,713, Home,05-09-2023,rejected,0
+1502,Amit Reddy,30,f,Kolkata,169978,1508932,84,9.27,776,business,06/02/2023,Approved,0
+1231,Priya Singh,41,F,Delhi,204425,1091105,84,11.86,545,personal,2024-04-19,Approved,0
+1445,Sanjay Pillai,37,F,Hyderabad,21109,1261282,180,11.7,,Business,04/10/2022,Pending,0
+1121,Karan Nair,44,Female,Hyderabad,212853,1894389,120,11.23,615,Edu,25-05-2023,pending,1
+1451,Tara Verma,32,f,Ahmedabad,46424,653445,240,15.96,631,Business,03/29/2023,APPROVED,0
+1149,Karan Gupta,27,m,Chennai,81558,-262925,240,9.98,639,Home,28-02-2023,Pending,0
+1015,Rohan Kapoor,29,f,Ahmedabad,81700,3340932,180,16.38,617,Home,06-11-2023,APPROVED,0
+1075,Rohan Verma,51,M,Chennai,117972,2448817,84,13.82,671, Home,2022-10-09,rejected,0
+1210,Neha Iyer,38,M,Pune,83638,395696,84,14.81,604, Home,03-10-2023,Pending,0
+1093,  Amit Iyer  ,38,,Kolkata,107082,,12,9.5,593, business ,2022-03-13,Pending,0
+1215,Tara Menon,65,M,Kolkata,71856,2221597,240,9.58,720,PERSONAL,2022-02-25,Rejected,0
+1097,Karan Menon,41,M,Mumbai,148386,3183204,120,9.43,714,business,05/28/2023,pending,0
+1347,Pooja Nair,67,Male,Chennai,163579,1862856,120,9.66,596,Education,30-06-2022,Rejected,0
+1373,Manish Bose,24,Male,Chennai,176847,3060860,24,7.64,626,Education,04/25/2023,Approved,0
+1474,Anjali Joshi,61,,Mumbai,182444,346531,120,17.33,690,Business,31-10-2022,pending,0
+1111,Neha Verma,53,m,Hyderabad,60482,3476290,48,16.31,590,Personal,19-10-2023,pending,0
+1443,Arjun Reddy,30,m,Bangalore,148009,3207309,120,15.97,641,Edu,2023-10-15,approved,1
+1106,Rahul Rao,27,m,Hyderabad,92487,1106946,36,11.17,818,AUTO,11/14/2022,Pending,0
+1221,Anjali Joshi,29,f,Kolkata,210134,3767892,24,15.99,535,personal,10/06/2022,Approved,0
+1494,Karan Pillai,65,M,Pune,152355,3124245,12,16.8,603,Business,30-05-2022,Rejected,0
+1196,Meera Shah,35,Female,Bangalore,66860,2736363,120,11.85,621,Edu,16-03-2023,Approved,0
+1427,Neha Joshi,59,m,Bangalore,151155,481728,120,16.49,574,PERSONAL,2023-10-28,pending,0
+1383,Manish Gupta,41,m,Chennai,58159,261895,120,18.18,814,Business,16-08-2022,APPROVED,0
+1148,Neha Patel,39,f,Delhi,108797,3925577,180,14.72,765,auto,04/27/2024,APPROVED,1
+1137,Manish Rao,33,F,Ahmedabad,152932,2007964,180,17.17,774,Home,02/07/2023,Rejected,0
+1401,Priya Das,54,m,Hyderabad,210720,214633,240,11.76,545,AUTO,27-03-2023,APPROVED,0
+1384,Vikram Gupta,42,M,Ahmedabad,167799,3176077,12,13.53,654, Home,29-05-2023,pending,0
+1098,Rahul Verma,68,M,Hyderabad,22912,1978349,24,16.98,814,Edu,02/19/2023,Pending,0
+1105,Nikhil Mehta,54,m,Bangalore,113393,1613854,60,11.76,693,Business,03/19/2024,Pending,0
+1500,Neha Gupta,34,F,Delhi,129360,2947501,24,8.36,767,Education,2022-07-21,Approved,1
+1462,Amit Iyer,26,f,Kolkata,127110,2958764,180,15.12,625,AUTO,20-06-2023,Rejected,0
+1436,Nikhil Kulkarni,60,F,Ahmedabad,151540,1828907,240,16.52,716,Personal,10-07-2022,rejected,0
+1254,Manish Gupta,28,Female,Bangalore,61821,938731,48,8.89,736, Home,07/26/2022,approved,1
+1345,Amit Sharma,64,F,Hyderabad,170307,472567,84,11.48,652,AUTO,31-08-2022,Rejected,1
+1477,Manish Singh,68,F,Pune,110461,3816204,60,13.04,736,Personal,06-03-2022,APPROVED,0
+1233,Sanjay Joshi,64,f,Delhi,170652,2508360,60,17.59,558,Home,07/22/2022,Rejected,0
+1396,Anjali Rao,30,f,Mumbai,218654,1386672,120,18.07,675,Edu,04/21/2024,Pending,0
+1223,Priya Sharma,36,M,Ahmedabad,113414,1656332,36,9.47,538, business ,18-08-2022,approved,0
+1270,Kavya Patel,61,m,Delhi,141789,3780523,48,13.01,715,BUSINESS,2023-02-28,pending,0
+1368,Nikhil Singh,22,f,Hyderabad,111891,3088350,36,10.26,540,Edu,03/25/2023,APPROVED,1
+1008,Sanjay Joshi,35,F,Ahmedabad,41831,3219980,12,16.97,598,Car,2023-09-03,Rejected,0
+1061,Nikhil Bose,32,m,Hyderabad,184405,3465190,180,18.16,760,personal,08-12-2022,Pending,0
+1291,Isha Mehta,44,f,Delhi,30000,3811775,36,12.92,729,HOME,2023-09-18,approved,0
+1088,Tara Kapoor,66,Male,Hyderabad,174602,2275316,60,12.49,740,Home,05/23/2024,Pending,1
+1470,Anjali Kapoor,35,M,Hyderabad,154778,2101909,48,14.01,756,Personal,18-01-2024,Pending,0
+1454,  Sneha Kapoor  ,43,Male,Kolkata,123018,281503,24,11.52,694, Home,18-02-2024,Pending,0
+1077,Divya Gupta,26,Male,Pune,213947,1792746,36,9.71,796,PERSONAL,29-05-2023,pending,0
+1488,Rahul Mehta,46,F,Ahmedabad,101298,2579886,240,17.88,704,Education,04-01-2024,APPROVED,0
+1308,Rahul Patel,32,Male,Delhi,168722,,48,17.52,728,education,08-10-2023,Rejected,0
+1220,Tara Patel,40,f,Bangalore,49311,103120,36,15.22,603,education,06/20/2023,pending,0
+1317,Rahul Sharma,53,f,Mumbai,"Rs.170,539",2478085,120,15.96,628,HOME,07/11/2023,Rejected,0
+1511,Kavya Pillai,53,Male,Pune,159696,2342690,12,17.98,536,Education,28-01-2023,APPROVED,0
+1026,Isha Patel,44,m,Bangalore,130666,584545,12,10.89,540,Personal,2023-11-30,Pending,0
+1087,Kavya Verma,48,f,Delhi,146521,3038027,180,8.31,561,PERSONAL,2022-06-01,approved,0
+1437,Manish Pillai,67,F,Kolkata,125698,3936292,240,13.84,537, Home,23-12-2023,Approved,1
+1360,Meera Singh,25,F,Bangalore,93915,512868,180,14.3,659, business ,12-07-2022,Approved,0
+1135,Tara Gupta,41,f,Pune,210466,3660361,84,18.23,586,PERSONAL,2023-07-30,APPROVED,0
+1473,Rahul Sharma,51,f,Kolkata,60415,2999872,180,16.94,818, Home,2023-04-20,pending,0
+1237,Isha Pillai,43,m,Pune,119811,1184289,36,7.79,632,HOME,01-03-2022,rejected,0
+1046,Manish Patel,43,m,Hyderabad,191413,1604286,24,13.07,694, Home,22-04-2024,Approved,0
+1118,Divya Bose,68,M,Pune,35710,1496206,48,15.56,573,BUSINESS,2022-05-17,APPROVED,1
+1321,Karan Bose,58,m,Bangalore,116739,2791712,120,11.52,559,BUSINESS,2023-01-21,rejected,0
+1314,Sneha Menon,60,M,Chennai,101305,2087849,180,11.11,676,business,08/03/2023,APPROVED,0
+1332,Divya Kapoor,56,Female,Kolkata,98387,2472844,84,16.02,723,Auto,2024-02-05,Rejected,0
+1286,Tara Nair,48,f,Chennai,144334,1500178,120,9.14,805,Business,01/12/2022,approved,1
+1012,Rahul Pillai,25,m,Bangalore,51657,2817195,180,17.92,604,PERSONAL,06/12/2024,Rejected,0
+1011,Divya Iyer,55,m,Mumbai,175009,1409609,180,7.71,705,Personal,2022-03-01,rejected,0
+1115,Rohan Gupta,56,f,Hyderabad,47146,3305503,60,10.11,,home,03/06/2023,pending,1
+1293,Kavya Sharma,54,f,Mumbai,163024,3972967,120,16.73,767,business,12/10/2023,approved,0
+1453,Sanjay Sharma,53,f,Ahmedabad,143341,1878958,120,16.78,555,business,04-01-2022,Pending,0
+1428,Isha Shah,46,m,Hyderabad,80541,2654137,48,13.53,766,Education,2022-12-15,pending,1
+1194,Vikram Joshi,40,Male,Ahmedabad,72229,2235714,180,11.33,569,Edu,15-12-2023,APPROVED,0
+1449,Manish Iyer,28,f,Bangalore,84410,1285510,180,14.77,558,education,27-02-2024,Pending,0
+1202,Neha Patel,38,F,Kolkata,62094,3324661,180,13.72,773,Business,2023-08-10,APPROVED,1
+1094,Rahul Mehta,34,Female,Hyderabad,136920,1479821,36,11.57,686,Business,2022-02-23,approved,1
+1515,Arjun Verma,27,Female,Pune,111681,1777757,84,8.12,645,auto,26-10-2023,rejected,0
+1213,Vikram Gupta,25,m,Mumbai,177991,2776382,36,12.34,629,Car,09/23/2023,Rejected,0
+1044,Pooja Gupta,51,f,Delhi,165841,964209,180,15.19,708,,2024-03-07,APPROVED,0
+1102,Nikhil Rao,61,Male,Bangalore,133281,336413,180,12.36,675,PERSONAL,27-02-2022,rejected,0
+1145,Meera Mehta,60,Female,Mumbai,203014,629159,240,9.78,686,Edu,21-01-2023,approved,0
+1410,Meera Kapoor,25,Male,Ahmedabad,53270,561802,60,11.12,731,business,2023-12-14,rejected,0
+1168,Raj Gupta,45,F,Kolkata,71303,1435223,24,17.64,709,home,22-02-2022,Rejected,1
+1424,Sanjay Patel,26,Female,Hyderabad,64919,3005632,180,14.28,679,Personal,01/01/2024,pending,1
+1304,Neha Singh,60,m,Ahmedabad,165150,3504799,12,8.76,697,Education,10/20/2023,rejected,0
+1491,Meera Bose,47,F,Ahmedabad,204186,2432013,36,9.69,715,PERSONAL,2023-05-18,pending,0
+1089,Rohan Kulkarni,49,F,Hyderabad,106848,3520447,180,11.89,568,personal,11/17/2022,APPROVED,0
+1134,Neha Menon,51,F,Hyderabad,95970,1952301,24,15.07,600,education,11-05-2023,approved,0
+1069,Priya Gupta,53,m,Pune,44309,3716620,180,8.6,753,home,02/24/2023,approved,0
+1377,Divya Rao,56,Male,Pune,"Rs.126,093",3255221,120,16.59,685,business,07/31/2023,approved,0
+1448,Rohan Patel,22,m,Delhi,32911,3986377,48,17.96,582,Home,05/26/2024,approved,0
+1245,Nikhil Sharma,,F,Chennai,199711,334351,84,10.32,575,Home,31-01-2023,Pending,0
+1232,Nikhil Kapoor,68,m,Chennai,42831,1987949,24,16.34,591,Home,2022-03-05,approved,0
+1164,Rahul Nair,59,M,Ahmedabad,,2868671,12,10.19,542,education,08/28/2022,approved,0
+1481,Raj Rao,47,m,Pune,189903,2759735,84,12.85,791, business ,14-04-2023,rejected,0
+1406,Neha Iyer,28,F,Chennai,18926,2661207,60,7.63,774,Edu,2024-04-06,rejected,0
+1211,Meera Reddy,66,M,Mumbai,73947,2049872,24,8.96,635, business ,2022-01-10,Pending,0
+1352,Neha Bose,59,f,Hyderabad,89106,3773249,180,16.09,705, business ,2023-02-28,approved,0
+1305,  Priya Rao  ,45,M,Hyderabad,85263,2315919,60,7.77,784,PERSONAL,04/02/2024,Rejected,0
+1434,Arjun Verma,46,Female,Hyderabad,160899,935904,36,12.72,616, business ,13-05-2024,pending,0
+1067,Manish Pillai,30,Female,Ahmedabad,108472,1444354,240,15.89,713,education,2024-06-09,Pending,0
+1391,Pooja Verma,53,f,Delhi,100694,2082820,240,8.47,621, business ,07/29/2023,Approved,0
+1333,Sneha Singh,53,Female,Pune,162330,2625409,12,9.27,522,home,04/28/2023,Rejected,0
+1426,Karan Joshi,46,F,Pune,103134,1951206,180,7.83,763,HOME,06-05-2023,pending,0
+1394,Meera Das,57,F,Hyderabad,"Rs.99,889",3865706,84,12.44,587,auto,08/18/2023,Pending,0
+1497,Raj Menon,44,Female,Hyderabad,107211,3912565,36,8.63,599,business,2024-05-01,pending,1
+1366,Amit Patel,58,f,Ahmedabad,198461,2550695,36,11.59,565,auto,2023-05-27,Pending,1
+1265,Rohan Shah,40,f,Hyderabad,,479128,12,13.13,711,BUSINESS,11/02/2022,Approved,0
+1128,Neha Iyer,66,f,Bangalore,112763,2183876,48,8.83,622,auto,20-03-2024,Approved,0
+1081,Isha Gupta,45,Female,Pune,193763,3166955,240,12.11,599,Edu,12-04-2022,rejected,0
+1057,Anjali Kapoor,,F,Mumbai,125090,1939549,180,10.7,638,PERSONAL,10/17/2022,pending,0
+1043,Karan Reddy,51,M,Mumbai,109740,990455,24,16.09,540,home,2022-07-24,rejected,0
+1295,Vikram Kulkarni,59,f,Kolkata,201892,2347664,84,15.33,803,auto,08/03/2022,Pending,0
+1161,Meera Iyer,29,f,Hyderabad,116162,3788524,120,12.43,713,Education,12/01/2023,pending,1
+1157,Divya Kulkarni,65,m,Ahmedabad,216534,2304512,48,15.88,561, business ,06/25/2023,APPROVED,0
+1322,Divya Joshi,52,Female,Mumbai,149553,3749519,36,12.34,,HOME,2022-08-05,approved,0
+1110,Tara Menon,68,Female,Chennai,157987,1053145,60,18.12,760,AUTO,11/26/2023,Rejected,0
+1206,Vikram Gupta,36,F,Pune,,3243851,120,12.88,815,PERSONAL,01-03-2023,Rejected,0
+1004,Nikhil Kapoor,28,Female,Delhi,162714,1279678,84,13.85,555,home,02-03-2024,Approved,0
+1140,Karan Nair,,M,Hyderabad,115831,3384040,84,13.64,707,auto,09/09/2023,Rejected,1
+1455,Anjali Kapoor,23,Female,Chennai,96347,2968741,120,17.36,703,Education,10-10-2023,Pending,0
+1189,Manish Singh,58,m,Bangalore,196706,3269622,240,7.8,756,Car,27-03-2024,pending,0
+1054,Kavya Pillai,49,Male,Bangalore,31468,1108971,180,8.75,553,education,03/17/2022,Pending,0
+1029,Pooja Sharma,63,,Hyderabad,104051,1218545,24,18.14,662,PERSONAL,06-06-2023,Pending,1
+1465,Anjali Patel,24,f,Pune,92727,929083,120,10.27,752,Home,2024-01-29,rejected,0
+1335,Kavya Shah,21,F,Kolkata,69051,190967,240,13.17,638,business,2023-11-22,APPROVED,0
+1431,Rohan Gupta,58,f,Mumbai,216463,665410,36,12.48,669,Edu,15-08-2023,approved,0
+1361,Priya Kapoor,22,F,Delhi,91954,1179086,36,15.37,524,Auto,2022-06-04,Rejected,0
+1068,Manish Verma,35,Female,Mumbai,101408,3173519,180,15.26,715,Edu,03/22/2024,approved,0
+1519,Sanjay Das,60,f,Delhi,206142,3590776,24,14.01,659, Home,2023-03-14,APPROVED,0
+1268,Isha Pillai,63,Male,Kolkata,62560,3575894,240,9.49,569,Education,29-01-2024,Pending,1
+1434,Arjun Verma,46,Female,Hyderabad,160899,935904,36,12.72,616, business ,13-05-2024,pending,0
+1103,Neha Shah,49,M,Mumbai,114662,3538388,60,8.34,566, business ,04/19/2023,rejected,0
+1433,Priya Joshi,56,M,Mumbai,202380,2398937,84,8.71,664,home,03/19/2023,rejected,0
+1341,Anjali Pillai,41,Male,Chennai,168395,1178585,36,17.92,617,Edu,2022-07-24,Pending,0
+1423,Neha Das,31,M,Kolkata,178763,3792338,84,13.45,545,Auto,04/28/2023,Approved,0
+1483,Neha Iyer,32,f,Bangalore,60271,1047847,24,7.95,682,business,28-03-2023,APPROVED,0
+1504,Nikhil Nair,32,Male,Hyderabad,129173,948730,240,10.0,577,Personal,2023-04-23,rejected,0
+1083,Karan Singh,28,Female,Delhi,191740,939636,12,8.06,690,auto,03/16/2024,approved,0
+1281,Pooja Shah,39,Male,Ahmedabad,31128,468628,36,17.12,668,PERSONAL,17-11-2022,Pending,0
+1035,Priya Das,51,m,Delhi,137384,1788291,48,15.4,716,education,2022-09-07,Pending,0
+1417,Arjun Verma,61,m,Bangalore,,2590444,120,9.56,579,PERSONAL,28-05-2024,Pending,0
+1325,Sanjay Sharma,67,f,Kolkata,40478,958458,180,14.17,761,Education,13-08-2022,rejected,0
+1450,Karan Iyer,25,Male,Mumbai,118348,1679866,84,18.46,652,Personal,2023-03-28,Rejected,0
+1165,Vikram Mehta,39,F,Pune,,2557848,84,10.11,593,business,28-02-2023,APPROVED,0
